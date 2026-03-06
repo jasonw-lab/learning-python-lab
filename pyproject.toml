@@ -1,0 +1,11 @@
+[project]
+name = "learning-python-lab"
+version = "0.1.0"
+description = "TDD-first python learning lab"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra"
+testpaths = ["tests"]
